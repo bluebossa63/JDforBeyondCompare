@@ -1,3 +1,5 @@
+
+
 # JD Compiler adapted for use in Beyond Compare
 
 ## Target Versions
@@ -7,6 +9,6 @@
 
 ## Build
 
-- build with maven on JDK 1.8
+- build with `mvn package` on JDK 1.8
 - take target/build/BCFormats.bcpkg and import it to Beyond Compare
 - for your convenience you find the binaries [here](../../raw/master/BCFormats.bcpkg)
